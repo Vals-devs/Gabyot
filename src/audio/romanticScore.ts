@@ -4,7 +4,7 @@
  * (no artificial looping/repeating) with a smooth fade-in and musical fade-out.
  */
 
-const AUDIO_URL = '/audio/angel-love-you.m4a';
+const AUDIO_URL = `${import.meta.env.BASE_URL}audio/angel-love-you.m4a`;
 // Clean cutoff right before the non-song closing SFX that starts at 25.0s in the source clip
 const TRACK_END_SEC = 24.85;
 const FADE_OUT_DURATION_SEC = 2.4;
