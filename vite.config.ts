@@ -1,9 +1,9 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-export default defineConfig(({ command }) => ({
-  // Use repository subpath when building for GitHub Pages, root '/' for local dev
-  base: command === 'build' ? '/Gabyot/' : '/',
+export default defineConfig(() => ({
+  // Root '/' on Vercel & local dev; '/Gabyot/' only when building inside GitHub Pages Actions
+  base: process.env.GITHUB_ACTIONS === 'true' ? '/Gabyot/' : '/',
   plugins: [react()],
   server: {
     host: '127.0.0.1',
